@@ -18,13 +18,12 @@
 <p>A cut that size can be spread evenly or placed deliberately, and the division needed to know what each choice would cost. This is a long-consideration purchase, with more than a year between a patient's first lead and a completed procedure, so waiting to see what the cut did to procedures wasn't an option.</p>
 <h2>What I did</h2>
 <ul>
-<li>Wrote the Python media mix models myself, using a holdout and regression modeling so the guidance rested on incremental effects and not on correlations.</li>
-<li>Worked with Finance on where to protect spend.</li>
+<li>I built the media mix models in Python, checked their predictions against a holdout period, and worked with Finance to decide where to protect spend.</li>
 <li>Took the results to the executive team: the division President and the VPs of Marketing, Sales, and Finance.</li>
 </ul>
 <div class="result"><strong>Result:</strong> leads fell by only a fraction of the decline we assumed based on past cuts.</div>
-<h2>Demo: the same approach on made-up data</h2>
-<p>The real data stays private, so I rebuilt the method on synthetic data. It simulates three years of weekly leads for a made-up brand across five channels, with carryover (adstock) and diminishing returns (saturation). Everything from here down is simulated. That has one advantage: I can grade the model against the truth, which you never get to do with real data. It's also a best case, since the data follows the model's own equations and the forecast below uses actual holdout spend. Real data won't be this kind.</p>
+<h2>Demo: comparing budget cuts with a media mix model</h2>
+<p>I built this example to show how I’d approach a similar budget decision. It uses synthetic data across five channels, simulating three years of weekly leads for a made-up brand with carryover (adstock) and diminishing returns (saturation). Everything from here down is simulated. That has one advantage: I can grade the model against the truth, which you never get to do with real data. It's also a best case, since the data follows the model's own equations and the forecast below uses actual holdout spend. Real data won't be this kind.</p>
 <figure><figcaption>Demo: on 26 weeks it never saw, the model averaged 1.8% error, vs. 9.7% for a flat average</figcaption><div id="bt"></div></figure>
 <h3>Demo: two ways to take a 20% cut</h3>
 <figure><figcaption>Demo: reallocating costs fewer leads than cutting evenly, in one simulated world</figcaption><div id="sc"></div></figure>
